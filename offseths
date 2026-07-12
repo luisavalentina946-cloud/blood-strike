@@ -1,0 +1,89 @@
+#pragma once
+
+namespace bloodnetwork {
+    namespace offsets {
+
+        constexpr auto ACTOR_COMPONENT = 0x20;
+        constexpr auto ACTOR_INSTANCE = 0xD0;
+        constexpr auto ACTOR_PROPS = 0xC0;
+        constexpr auto ACTOR_TYPE = 0x50;
+        constexpr auto ARMOR = 0x480;
+        constexpr auto ASSIST_COUNT = 0x980;
+        constexpr auto BIPED_POSE = 0xD0;
+        constexpr auto BIPED_POSE_BASE = 0x20;
+        constexpr auto BONE_ARRAY = 0xC0;
+        constexpr auto CAMERA_FOV = 0x90;
+        constexpr auto CAMERA_OFFSET = 0x220;
+        constexpr auto CAM_POS_X = 0x74;
+        constexpr auto CAM_POS_Y = 0x74;
+        constexpr auto CAM_POS_Z = 0x74;
+        constexpr auto CLIENT_CONTROLLER = 0x6890F10;
+        constexpr auto COLLISION_SKELETON = 0x18;
+        constexpr auto CURRENT_MAP = 0x508;
+        constexpr auto CURRENT_WEAPON = 0x508;
+        constexpr auto ClientEngine = 0x65F8DE0;
+        constexpr auto ClientEngineSteam = 0x65F9840;
+        constexpr auto ClientPlayer_offset = 0x28;
+        constexpr auto DEATH_COUNT = 0x980;
+        constexpr auto ENTITYLIST_HEAD = 0x38;
+        constexpr auto ENTITYLIST_NEXT = 0x38;
+        constexpr auto ENTITY_MASK = 0x480;
+        constexpr auto ENTITY_OFFSET = 0x10;
+        constexpr auto EntityList = 0x6DE9620;
+        constexpr auto EntityListSteam = 0x6E75448;
+        constexpr auto FLY_SPEED = 0x84;
+        constexpr auto FN_GetBoneTrans = 0xCEF80;
+        constexpr auto FN_GetRawInput = 0x5CF34FC;
+        constexpr auto FN_IEntityCtor = 0x2A8B70;
+        constexpr auto FN_IObjectDtor = 0xD9090;
+        constexpr auto FN_IObjectInit = 0x42DE80;
+        constexpr auto FN_RenderFrame = 0x1BEAE90;
+        constexpr auto FN_UpdateActor = 0x4436E0;
+        constexpr auto FN_WorldToScreen = 0x243B90;
+        constexpr auto FOV = 0x19C;
+        constexpr auto GLOW_INDEX = 0x130;
+        constexpr auto GRAVITY = 0x140;
+        constexpr auto IAREA = 0x1F8;
+        constexpr auto IENTITY = 0x8;
+        constexpr auto IGameplay_offset = 0x30;
+        constexpr auto IN_VEHICLE = 0x80;
+        constexpr auto IS_BOT_FLAG = 0xB0;
+        constexpr auto IS_CROUCHING = 0x182;
+        constexpr auto IS_DEAD = 0xB0;
+        constexpr auto IS_DEFUSING = 0xB0;
+        constexpr auto IS_KNOCKED = 0x80;
+        constexpr auto IS_PLANTING = 0x1C8;
+        constexpr auto IS_PRONE = 0x1C9;
+        constexpr auto IS_SCOPED = 0x194;
+        constexpr auto IS_SPRINTING = 0x194;
+        constexpr auto IS_VISIBLE = 0x182;
+        constexpr auto IWorld_ptr = 0x65F7AD0;
+        constexpr auto JUMP_STATE = 0x278;
+        constexpr auto KILL_COUNT = 0x980;
+        constexpr auto LOCAL_ACTOR_OFFSET = 0x70;
+        constexpr auto LOCAL_PING_STABLE = 0x360;
+        constexpr auto LocalPlayerUnity = 0x6E7DEF0;
+        constexpr auto MAIN_RENDER_VIEWPORT = 0x65F7B40;
+        constexpr auto MATCH_STATE = 0x128;
+        constexpr auto MAX_HEALTH = 0xA8;
+        constexpr auto MOVE_SPEED = 0x478;
+        constexpr auto M_POSE = 0x28;
+        constexpr auto M_SKELETON_NAME = 0x8;
+        constexpr auto NO_RECOIL = 0x2C8;
+        constexpr auto NO_SPREAD = 0x194;
+        constexpr auto PING = 0x5A8;
+        constexpr auto PLAYER_NAME = 0xC0;
+        constexpr auto RELOAD_STATE = 0x80;
+        constexpr auto REVIVE_STATE = 0x84;
+        constexpr auto SPREAD_FACTOR = 0x108;
+        constexpr auto TEAM_ID = 0x1D8;
+        constexpr auto THIRD_PERSON = 0xB0;
+        constexpr auto TIME_SCALE = 0x6D8DA10;
+        constexpr auto VEHICLE_PTR = 0xC0;
+        constexpr auto VIEW_ANGLES = 0x114;
+        constexpr auto WEAPON_MANAGER = 0xD0;
+        constexpr auto WEAPON_NAME = 0xC0;
+        constexpr auto WEAPON_SKIN_ID = 0x480;
+
+    }
+}
